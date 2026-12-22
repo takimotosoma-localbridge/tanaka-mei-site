@@ -698,8 +698,9 @@ body.tm .card .csub{color:var(--blue);font-weight:700;font-family:var(--maru);ma
    ===================================================================== */
 .greet p,.card p,.ep p,.mic p,.view p,p.lead,p.note,p.iglead,.sform .pnote,.support .alt-contact,
 .support .perks li>span:last-child,.ppb p{
-  word-break:normal;overflow-wrap:break-word;line-break:strict;text-wrap:pretty}
-.greet p,.card p,.ep p,.view p{text-align:justify}
+  word-break:normal;overflow-wrap:break-word;line-break:strict;text-wrap:wrap}
+/* 両端そろえはiPhoneで文字の間が大きく空くことがあるため、左そろえにする */
+.greet p,.card p,.ep p,.view p,p.lead,p.note{text-align:left;text-wrap:wrap;letter-spacing:.02em}
 /* 長い文章の中では、かっこのかたまりも普通の文字として流す（行末の「（」は禁則処理で防がれる） */
 .greet p .nb,.card p .nb,.ep p .nb,.mic p .nb,.view p .nb,p.lead .nb,p.note .nb{display:inline}
 @media(max-width:560px){ body.tm .greet{padding:20px 16px 20px 22px} }
